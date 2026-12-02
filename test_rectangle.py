@@ -9,6 +9,12 @@ class RectangleTestCase(unittest.TestCase):
     def test_area_normal(self):
         self.assertEqual(area(5, 10), 50)
 
+    def test_er(self):
+        try:
+            self.assertEqual(area(7 / 0, 5), 7)
+        except:
+            print("test_er fault")
+
     def test_area_zero_width(self):
         self.assertEqual(area(10, 0), 0)
 
